@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Cup — 5-a-side Soccer</title>
+<style>
+  html, body {
+    margin: 0; padding: 0;
+    background: #070a1c;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  #wrap {
+    width: 1280px;
+    margin: 0 auto;
+    padding: 18px 0 28px;
+  }
+  canvas {
+    display: block;
+    width: 1280px;
+    height: 800px;
+    border-radius: 10px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.6);
+    background: #12351a;
+  }
+  #help {
+    color: #9fb0d8;
+    font-size: 15px;
+    line-height: 1.7;
+    padding: 14px 6px 0;
+  }
+  #help b { color: #ffd166; }
+  #help .keys { color: #e8eefc; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="help">
+    <b>AURORA CUP</b> — 5-a-side arcade soccer. You are <span class="keys">AZURE FC</span> (blue),
+    against <span class="keys">CRIMSON FC</span> (red). First to the final whistle wins.<br>
+    <span class="keys">WASD / arrows</span> move &nbsp;·&nbsp; <span class="keys">Hold SPACE</span> charge a shot, release to shoot
+    &nbsp;·&nbsp; <span class="keys">X</span> pass &nbsp;·&nbsp; <span class="keys">Click</span> pass toward the mouse
+    &nbsp;·&nbsp; <span class="keys">Shift</span> sprint &nbsp;·&nbsp; <span class="keys">P</span> pause &nbsp;·&nbsp; <span class="keys">M</span> mute &nbsp;·&nbsp; <span class="keys">R</span> restart after full time.<br>
+    A 2:00 match. Score more than Crimson before the clock runs out.
+  </div>
+</div>
+<script src="src/config.js"></script>
+<script src="src/audio.js"></script>
+<script src="src/physics.js"></script>
+<script src="src/ai.js"></script>
+<script src="src/render.js"></script>
+<script src="src/main.js"></script>
+</body>
+</html>
